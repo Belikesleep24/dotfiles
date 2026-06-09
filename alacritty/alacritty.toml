@@ -1,0 +1,47 @@
+[window]
+padding.x = 16
+padding.y = 12
+opacity = 0.88
+decorations = "None"
+startup_mode = "Windowed"
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+bold = { family = "JetBrainsMono Nerd Font", style = "ExtraBold" }
+size = 13.0
+
+[colors.primary]
+background = "#0a0a0a"
+foreground = "#e8e8e8"
+
+[colors.normal]
+black   = "#1a1a1a"
+red     = "#cc4444"
+green   = "#44aa66"
+yellow  = "#ccaa44"
+blue    = "#4488cc"
+magenta = "#aa44cc"
+cyan    = "#44aacc"
+white   = "#cccccc"
+
+[colors.bright]
+black   = "#333333"
+red     = "#ff6666"
+green   = "#66cc88"
+yellow  = "#ffcc66"
+blue    = "#66aaff"
+magenta = "#cc66ff"
+cyan    = "#66ccff"
+white   = "#ffffff"
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+blink_interval = 600
+unfocused_hollow = true
+
+[scrolling]
+history = 5000
+
+[bell]
+duration = 0
